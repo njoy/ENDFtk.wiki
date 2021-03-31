@@ -1,1 +1,0 @@
-Initially, we are considering using [pybind11](https://github.com/pybind/pybind11) for our binding.
